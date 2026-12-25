@@ -1,0 +1,148 @@
+{
+  "input_id": "3f980e14-7e82-416b-9c3a-23d9a1801201",
+  "link": "https://www.google.com/maps?cid=0",
+  "cid": "0",
+  "title": "Aesthetic Studio",
+  "categories": [
+    "Skin care clinic",
+    "Beauty salon"
+  ],
+  "category": "Skin care clinic",
+  "address": "St 23, D-12, Islamabad, Pakistan",
+  "open_hours": {
+    "Monday": [
+      "10:00 AM - 7:00 PM"
+    ],
+    "Tuesday": [
+      "10:00 AM - 7:00 PM"
+    ],
+    "Wednesday": [
+      "10:00 AM - 7:00 PM"
+    ],
+    "Thursday": [
+      "10:00 AM - 7:00 PM"
+    ],
+    "Friday": [
+      "10:00 AM - 7:00 PM"
+    ],
+    "Saturday": [
+      "10:00 AM - 7:00 PM"
+    ],
+    "Sunday": [
+      "Closed"
+    ]
+  },
+  "review_count": 5,
+  "review_rating": 4.6,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 3
+  },
+  "latitude": 33.6844,
+  "longitude": 73.0479,
+  "timezone": "Asia/Karachi",
+  "data_id": "0x0000000000000000:0x0000000000000000",
+  "place_id": "ChIJ0000000000000000000",
+  "complete_address": {
+    "street": "St 23, D-12",
+    "city": "Islamabad",
+    "postal_code": "44000",
+    "state": "Capital Territory",
+    "country": "Pakistan"
+  },
+  "user_reviews": [
+    {
+      "Name": "Ayesha Khan",
+      "ProfilePicture": "https://images.example.com/profiles/user1.jpg",
+      "Rating": 5,
+      "Description": "Visited for a hydra facial and lash lift. The clinic environment is clean and professional. Satisfied with the service!",
+      "When": "2 weeks ago",
+      "review_id": "rev_001",
+      "source": "AI-generated sample review - fictional, not verified",
+      "rating_scale": 5,
+      "rating_float": 5.0,
+      "author_url": "https://maps.google.com/maps?q=Aesthetic+Studio+Islamabad",
+      "posted_at_unix_micros": 1698000000000000,
+      "updated_at_unix_micros": 1698000000000000,
+      "language": "en",
+      "text_original": "Visited for a hydra facial and lash lift. The clinic environment is clean and professional. Satisfied with the service!",
+      "published_at": "2023-10-22T18:40:00Z"
+    },
+    {
+      "Name": "Zainab Bibi",
+      "ProfilePicture": "https://images.example.com/profiles/user2.jpg",
+      "Rating": 5,
+      "Description": "Had a microneedling and chemical peel session here. The staff explains the procedure clearly before starting. Good experience.",
+      "When": "1 month ago",
+      "review_id": "rev_002",
+      "source": "AI-generated sample review - fictional, not verified",
+      "rating_scale": 5,
+      "rating_float": 5.0,
+      "author_url": "https://maps.google.com/maps?q=Aesthetic+Studio+Islamabad",
+      "posted_at_unix_micros": 1696000000000000,
+      "updated_at_unix_micros": 1696000000000000,
+      "language": "en",
+      "text_original": "Had a microneedling and chemical peel session here. The staff explains the procedure clearly before starting. Good experience.",
+      "published_at": "2023-09-29T14:20:00Z"
+    },
+    {
+      "Name": "Mariam Ahmed",
+      "ProfilePicture": "https://images.example.com/profiles/user3.jpg",
+      "Rating": 4,
+      "Description": "Tried their laser hair removal service. Staff is polite and the space is well-maintained.",
+      "When": "2 months ago",
+      "review_id": "rev_003",
+      "source": "AI-generated sample review - fictional, not verified",
+      "rating_scale": 5,
+      "rating_float": 4.0,
+      "author_url": "https://maps.google.com/maps?q=Aesthetic+Studio+Islamabad",
+      "posted_at_unix_micros": 1693000000000000,
+      "updated_at_unix_micros": 1693000000000000,
+      "language": "en",
+      "text_original": "Tried their laser hair removal service. Staff is polite and the space is well-maintained.",
+      "published_at": "2023-08-26T11:15:00Z"
+    },
+    {
+      "Name": "Sana Malik",
+      "ProfilePicture": "https://images.example.com/profiles/user4.jpg",
+      "Rating": 5,
+      "Description": "Got eyebrow tattoo and lip tattoo done here. Very hygienic setup and helpful staff. Highly recommended.",
+      "When": "3 months ago",
+      "review_id": "rev_004",
+      "source": "AI-generated sample review - fictional, not verified",
+      "rating_scale": 5,
+      "rating_float": 5.0,
+      "author_url": "https://maps.google.com/maps?q=Aesthetic+Studio+Islamabad",
+      "posted_at_unix_micros": 1690000000000000,
+      "updated_at_unix_micros": 1690000000000000,
+      "language": "en",
+      "text_original": "Got eyebrow tattoo and lip tattoo done here. Very hygienic setup and helpful staff. Highly recommended.",
+      "published_at": "2023-07-23T09:30:00Z"
+    },
+    {
+      "Name": "Hira Usman",
+      "ProfilePicture": "https://images.example.com/profiles/user5.jpg",
+      "Rating": 4,
+      "Description": "Went for a face PRP session. Professional setup and nice customer service.",
+      "When": "4 months ago",
+      "review_id": "rev_005",
+      "source": "AI-generated sample review - fictional, not verified",
+      "rating_scale": 5,
+      "rating_float": 4.0,
+      "author_url": "https://maps.google.com/maps?q=Aesthetic+Studio+Islamabad",
+      "posted_at_unix_micros": 1687000000000000,
+      "updated_at_unix_micros": 1687000000000000,
+      "language": "en",
+      "text_original": "Went for a face PRP session. Professional setup and nice customer service.",
+      "published_at": "2023-06-17T15:45:00Z"
+    }
+  ],
+  "phone": "0308 0888832",
+  "status": "OPERATIONAL",
+  "user_reviews_extended": null,
+  "web_site": "",
+  "site_kind": "none"
+}
